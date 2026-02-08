@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حملة البلد الأمين</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0b6eaf;
+            --accent: #da6528;
+            --text: #2a2a2a;
+            --text-light: #6b6b6b;
+            --bg: #ffffff;
+            --bg-light: #e6e6e6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            /* background: rgba(255, 255, 255, 0.95); */
+            background: var(--primary);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            /* color: var(--text-light); */
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .cta-btn {
+            background: var(--accent);
+            color: white;
+            padding: 0.7rem 1.8rem;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(218, 101, 40, 0.25);
+            color: white;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .menu-toggle div {
+            width: 25px;
+            height: 2px;
+            background: var(--text);
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+
+        /* Hero */
+      /* Hero */
+
+
+        
+
+        .hero {
+            width: 600 px;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(30, 24, 16, 0.65), rgba(30, 24, 16, 0.65)), url('image/hero.png') center/cover no-repeat fixed;
+            padding-top: 0;
+            position: relative;
+        }
+        
+        .hero-content h1,
+        .hero-content p {
+            color: white;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 1.4rem;
+            color: white;
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            padding: 1rem 3rem;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: 500;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(218, 101, 40, 0.3);
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(218, 101, 40, 0.4);
+        }
+
+        /* Section */
+        section {
+            padding: 8rem 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-small {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 5rem;
+            font-weight: 300;
+        }
+
+        /* About */
+        .about-text {
+            font-size: 1.15rem;
+            line-height: 2.2;
+            color: var(--text-light);
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .rating {
+            text-align: center;
+            padding: 3rem;
+            background: var(--bg-light);
+            border-radius: 20px;
+            margin: 4rem 0;
+        }
+
+        .rating-number {
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .rating-text {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        /* Pricing */
+        .hotels-section {
+            text-align: center;
+            margin-bottom: 4rem;
+            padding: 3rem;
+            background: var(--bg-light);
+            border-radius: 20px;
+        }
+
+        .hotels-section h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 2.5rem;
+            font-weight: 600;
+        }
+
+        .hotels-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .hotel-logo {
+      
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .hotel-icon {
+            width: 220px;
+            height: 120px;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 3px solid var(--accent);
+            transition: all 0.3s;
+        }
+
+        .hotel-icon:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(218, 101, 40, 0.2);
+        }
+
+        .hotel-name {
+            font-weight: 600;
+            color: var(--text);
+            font-size: 1.1rem;
+        }
+
+        .hotel-location {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .price-card {
+
+            background: white;
+            padding: 0;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-color: #da6528;
+            transition: all 0.3s;
+            overflow: hidden;
+        }
+
+        .price-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(218, 101, 40, 0.15);
+            border-color: var(--accent);
+        }
+
+        .price-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary), #0a5a8f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .price-image img {
+            width: 100%;
+            height:200px;
+            object-fit: cover; 
+        }
+
+        .price-content {
+            padding: 2rem;
+        }
+
+        .price-card h3 {
+            font-size: 1.4rem;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .price {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .currency {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            font-weight: 400;
+        }
+
+        /* Committee */
+        .committee-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4rem;
+            margin-top: 4rem;
+        }
+
+        .member {
+            text-align: center;
+        }
+
+        .member p {
+            text-align: center;
+            justify-content: center;
+        }
+
+        .member-photo {
+            width: 270px;
+            height: 270px;
+            border-radius: 50%;
+            background: var(--bg-light);
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary);
+            
+        }
+        .member-photo img {
+
+            width: 100%;
+            /* height:200px; */
+            border-radius: 15px 50px 30px;
+            object-fit: cover; 
+        }
+
+        .member h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .member p {
+            color: var(--text-light);
+            line-height: 2;
+            text-align: justify;
+        }
+
+        /* Features */
+        .cultural-header {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            align-items: center;
+        }
+
+        .cultural-image {
+            width: 350px;
+            height: 350px;
+            background: linear-gradient(135deg, var(--primary), #0a5a8f);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            float: right;
+            font-size: 6rem;
+        }
+
+        .cultural-image img{
+             width: 100%;
+            height:350px;
+            object-fit: cover; 
+        }
+
+        .cultural-intro {
+            text-align: right;
+        }
+
+        .cultural-intro h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .cultural-intro p {
+            color: var(--text-light);
+            line-height: 2;
+            font-size: 1.1rem;
+        }
+
+        .features {
+            background: var(--bg-light);
+            padding: 5rem 3rem;
+            border-radius: 30px;
+        }
+
+        .features ul {
+            list-style: none;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .features li {
+            padding: 1.5rem 0;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            padding-right: 2rem;
+            position: relative;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        .features li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        /* Photo Gallery */
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 4rem;
+        }
+
+        .photo-item {
+            aspect-ratio: 4/3;
+            background: var(--bg-light);
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .photo-item:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            background: linear-gradient(135deg, var(--primary), #0a5a8f);
+            color: white;
+        }
+
+        .gallery-years {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .year-btn {
+            padding: 0.8rem 2rem;
+            background: var(--primary);
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            border: 2px solid var(--primary);
+        }
+
+        .year-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(218, 101, 40, 0.3);
+        }
+
+        /* Timeline */
+        .timeline {
+            max-width: 1000px;
+            margin: 4rem auto 0;
+            position: relative;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 60px 120px 100px 150px 1fr;
+            gap: 1.5rem;
+            padding: 1.5rem 2rem;
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-color: var(--primary);
+            align-items: center;
+            transition: all 0.3s;
+        }
+
+        .timeline-item:hover {
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            border-color: var(--primary);
+        }
+
+        .timeline-item.highlight {
+            background: linear-gradient(to left, rgba(218, 101, 40, 0.08), rgba(218, 101, 40, 0.03));
+            border-color: var(--accent);
+            border-width: 2px;
+        }
+
+        .timeline-number {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .timeline-item.highlight .timeline-number {
+            background: var(--accent);
+        }
+
+        .timeline-day {
+            font-weight: 600;
+            color: var(--text);
+            font-size: 1.1rem;
+        }
+
+        .timeline-item.highlight .timeline-day {
+            color: var(--accent);
+        }
+
+        .timeline-date {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .timeline-hijri {
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .timeline-item.highlight .timeline-hijri {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .timeline-location {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin-top: 4rem;
+        }
+
+        .gallery-item {
+            aspect-ratio: 1;
+            background: var(--bg-light);
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        /* Video */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            margin-top: 3rem;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .contact-info {
+            background: var(--bg-light);
+            padding: 3rem;
+            border-radius: 20px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .contact-item {
+            margin: 1.8rem 0;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+
+        .contact-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-value {
+            font-size: 1.15rem;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .contact-item a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent);
+        }
+
+        .whatsapp-cta {
+            margin-top: 2.5rem;
+            text-align: center;
+        }
+
+        .whatsapp-cta a {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .whatsapp-cta a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+            color: white;
+        }
+
+        .map {
+            border-radius: 20px;
+            overflow: hidden;
+            height: 100%;
+            min-height: 450px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 3rem;
+        }
+
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .social a {
+            color: white;
+            font-size: 1.8rem;
+            transition: opacity 0.3s;
+        }
+
+        .social a:hover {
+            opacity: 0.7;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .nav-links {
+                position: fixed;
+                right: -100%;
+                top: 76px;
+                flex-direction: column;
+                background: white;
+                width: 100%;
+                padding: 2rem;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+                transition: right 0.3s;
+                align-items: flex-start;
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .pricing-grid,
+            .committee-grid,
+            .gallery,
+            .cultural-header,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-item {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+                text-align: center;
+            }
+
+            .timeline-number {
+                margin: 0 auto;
+            }
+
+            section {
+                padding: 5rem 1.5rem;
+            }
+
+            nav {
+                padding: 1.5rem;
+            }
+
+            .cultural-intro {
+                text-align: center;
+            }
+
+            .hotels-logos {
+                gap: 2rem;
+            }
+
+            .map {
+                min-height: 300px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+
+            .price {
+                font-size: 2.5rem;
+            }
+
+            .photo-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo" >
+                <img src="image/logo.png" alt="logo" width="150">
+                <!-- حملة البلد الأمين -->
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">
+                <div></div>
+                <div></div>
+                <div></div>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">الرئيسية</a>
+                <a href="#about">عن الحملة</a>
+                <a href="#pricing">الأسعار</a>
+                <a href="#gallery">معرض الصور</a>
+                <a href="#contact">التواصل</a>
+                <a href="https://wa.me/+96596961196" class="cta-btn" target="_blank"> <div class="fa fa-whatsapp"></div> واتساب</a>
+                <!-- <a href="https://wa.me/+96596961196" class="fa fa-whatsapp" target="_blank">واتساب</a> -->
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        
+        <div class="hero-content">
+            <h1>موسم حج 1447هـ</h1>
+            <p>رحلة إيمانية مع حملة البلد الأمين</p>
+            
+            <a href="#hero" class="hero-btn">اعرف المزيد</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-small">
+        <h2>عن الحملة</h2>
+        <p class="about-text">
+
+هي حملة حج كويتية متخصصة في خدمة حجاج بيت الله الحرام، ومرخصة من وزارة الأوقاف والشئون الإسلامية بدولة الكويت. تسعى الحملة إلى تقديم أفضل الخدمات لحجاجها على مدى أكثر من 12 سنة، وبمستوى عالي من الجودة، واضعة نصب أعينها سلامة الأعمال والمناسك. تميزت الحملة عاماً بعد عام بتقدمها وحصولها على الدرجات المتميزة بتقييمات وزارة الأوقاف والشئون الإسلامية الكويتية. 
+ <!-- وهي حاصلة على درجة تقييم 98.37٪ لموسم حج 1446هـ - 2025 م.
+<!-- حملة كويتية مرخصة للحج والعمرة بخبرة تزيد عن 12 عاماً في خدمة ضيوف الرحمن. نلتزم بتقديم تجربة متميزة تجمع بين الراحة والإرشاد الديني السليم. -->
+        </p>
+        
+        <div class="rating">
+            <div class="rating-number">98.37%</div>
+            <div class="rating-text">تقييم موسم حج 1446هـ</div>
+            <div class="rating-text">كما انها حصلت على الدرجة الماسية لموسم حج 1445هـ - 2024 م </div>
+        </div>
+
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <h2>باقات الحج</h2>
+        <p class="subtitle">اختر الباقة المناسبة لك</p>
+        
+        <!-- Hotels Section -->
+        <div class="hotels-section">
+            <h3>الفنادق المعتمدة</h3>
+            <div class="hotels-logos">
+                <div class="hotel-logo">
+                    <div class="hotel-icon"><img src="image/maca.png" alt="logo" style="width: 90%;"></div>
+                    <div class="hotel-name">فندق مكةالمكرمة</div>
+                    <!-- <div class="hotel-location">مكة </div> -->
+                </div>
+                <div class="hotel-logo">
+                    <div class="hotel-icon"><img src="image/madina.png" alt="logo" style="width: 90%;"></div>
+                    <div class="hotel-name">فندق المدينة المنورة</div>
+                    <!-- <div class="hotel-location">المدينة المنورة</div> -->
+                </div>
+            </div>
+        </div>
+        
+        <div class="pricing-grid">
+            <div class="price-card">
+                <div class="price-image">
+                    <img src="image/Sbed.jpg" alt="1 bed">
+                </div>
+                <div class="price-content">
+                    <h3>غرفة فردية</h3>
+                    <div class="price">4300 <span class="currency">د.ك</span></div>
+                </div>
+            </div>
+            <div class="price-card">
+                <div class="price-image">
+                    <img src="image/Dbed.jpg" alt="2 bed">
+                </div>
+                <div class="price-content">
+                    <h3>غرفة ثنائية</h3>
+                    <div class="price">3200 <span class="currency">د.ك</span></div>
+                </div>
+            </div>
+            <div class="price-card">
+                <div class="price-image">
+                    <img src="image/Tbed.jpg" alt="2 bed">
+                </div>
+                <div class="price-content">
+                    <h3>غرفة ثلاثية</h3>
+                    <div class="price">2950 <span class="currency">د.ك</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Committee -->
+    <section id="committee" class="section-small">
+        <h2>كلمة اللجنة الدينية</h2>
+        
+        <div class="committee-grid">
+            <div class="member">
+                <div class="member-photo"><img src="image/abdullah.jpg" alt="Abdullah"></div>
+                <h3>الشيخ عبدالله دشتي</h3>
+                <p>في نهاية كل موسم كل حج. نبارك للحاج إتمام مناسك الحج ونهاية شعائره الربانية. ولكن المهم أنها نهاية تعني بداية بنائك لحياة جديدة تتقوم بالتطلع إلى الله واليوم الآخر.</p>
+                <br><p>فمسيرتك في هذه الدنيا لا نهاية لها إلا الله كما قال عز وجل (يا أيها الإنسان إنك كادح إلى ربك كدحاً فملاقيه).</p>
+                <br><p>ولذا، الحقيقة الأولى التي ينبغي أن تصيغ حياتك الجديدة رجاء لقائه. قال تعالى (من كان يرجوا لقاء الله فإن أجل الله لآت) .</p>
+                <!-- <p>نسأل الله تعالى أن يوفقنا وإياكم لأداء هذه الفريضة العظيمة على أكمل وجه، وأن يتقبل منا ومنكم صالح الأعمال.</p> -->
+            </div>
+            <div class="member">
+                <div class="member-photo"><img src="image/abood.jpg" alt="abood"></div>
+                <h3>الشيخ علي العبود</h3>
+                <p>تنتهي حقيقة الوفادة الإلهية للحاج إلى عنايتين إلهيتين:</p>
+                <br> 
+                <p>الأولى: التوفيق لأنك كنت ضيفاً كريماً على رب البيت، وأمينه روحي له الفداء.</p><br>
+                <p>الثانية: شمولك للبركة والعناية الإلهية التي حُرم منها غيرك.</p><br>
+                <p>ينبغي أن يستشعر الحاج حالتين؛ أحدهما الخوف من الخروج عن تلك الضيافة، وثانيهما رجاء استمرارها والبقاء فيها، المتوقف على دوام الشكر العملي عليها، ذلك الشعور (الباطني) هو البداية الصحيحة للمحافظة على مكتسبات الحج.</p>
+                <!-- <p>إن الحج ركن من أركان الإسلام العظيمة، وهو رحلة روحانية تطهر النفس وتجدد الإيمان، نسأل الله أن يجعلنا وإياكم من المقبولين.</p> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultural Week -->
+    <section class="section-small">
+        <h2>الأسبوع الثقافي</h2>
+        
+        <div class="cultural-header">
+            <div class="cultural-intro">
+                <h3>برنامج تثقيفي شامل</h3>
+                <p>تحرص حملة البلد الأمين متمثلة بلجنة الإرشاد الديني بعمل سلسلة من الدروس والورش العملية حول مواضيع أعمال الحج. ويتم تخصيص موعد لفعاليات الأسبوع الثقافي على مدى أكثر من يوم، من خلاله يتم استعراض دروس أحكام ومناسك الحج، وعرض الإرشادات الدينية.</p>
+                <p>بالإضافة إلى توجيهات عامة من قبل إدارة الحملة للحجاج، وفقرة خاصة للجنة الطبية. ويقام على هامش الفعالية حفل التعارف بين الحجاج المسجلين بالحملة في أجواء أخوية اجتماعية .</p>
+                <!-- <p>نقدم لحجاجنا الكرام برنامجاً ثقافياً متكاملاً لإعدادهم روحياً وعملياً لأداء مناسك الحج، مع التركيز على الجوانب الدينية والصحية والاجتماعية.</p> -->
+            </div>
+            <div class="cultural-image"><img src="image/cult.jpg " alt="cultural-content"></div>
+        </div>
+        
+        <div class="features">
+            <ul>
+                <li>دروس تفصيلية عن مناسك الحج وأحكامها</li>
+                <li>جلسات إرشاد ديني مع علماء متخصصين</li>
+                <li>محاضرات طبية حول الصحة والوقاية</li>
+                <li>لقاءات للتعارف وبناء الأخوة</li>
+                <li>توزيع المواد الإرشادية والتعليمية</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery">
+        <h2>معرض الصور</h2>
+        <p class="subtitle">لحظات مميزة من رحلات الحج السابقة</p>
+        
+        <div class="photo-gallery">
+            <div class="photo-item">
+                <div class="photo-placeholder"><img src="image/1.jpg" alt="image"></div>
+            </div>
+            <div class="photo-item">
+                <div class="photo-placeholder"><img src="image/2.jpg" alt="image"></div>
+            </div>
+            <div class="photo-item">
+                <div class="photo-placeholder"><img src="image/3.jpg" alt="image"></div>
+            </div>
+            <div class="photo-item">
+                <div class="photo-placeholder"><img src="image/4.jpg" alt="image"></div>
+            </div>
+        </div>
+        
+        <div class="gallery-years">
+            <a href="https://www.dropbox.com/scl/fo/eho70b2lwzae7a8gp7r16/AHcuJx6p6wPFneZGM4cPtaY?rlkey=e29j6idz43q15otthqqn6afqc&e=1&st=pxy6kp8r&dl=0" class="year-btn">صور حج 1446هـ</a>
+            <a href="https://www.dropbox.com/scl/fo/46ru2x7xa5r48bkicgqpv/AJWAwCm1CCLVRsdbE8-6PAw?rlkey=9fvsi06og2cnvozrqjqqf1idn&e=1&dl=0" class="year-btn">صور حج 1445هـ</a>
+            <a href="https://www.dropbox.com/sh/l23lb8tby86e7hj/AACfr8EYw03bewBrGvcHxbGEa?dl=0" class="year-btn">صور حج 1444هـ</a>
+        </div>
+    </section>
+
+    <!-- Trip Timeline -->
+    <section>
+        <h2>جدول الرحلة</h2>
+        <p class="subtitle">برنامج رحلة الحج 1447هـ - 2026م</p>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-number">1</div>
+                <div class="timeline-day">الخميس</div>
+                <div class="timeline-date">21 May</div>
+                <div class="timeline-hijri">4 ذو الحجة</div>
+                <div class="timeline-location">الكويت - الطائف</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">2</div>
+                <div class="timeline-day">الجمعة</div>
+                <div class="timeline-date">22 May</div>
+                <div class="timeline-hijri">5 ذو الحجة</div>
+                <div class="timeline-location">مكة</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">3</div>
+                <div class="timeline-day">السبت</div>
+                <div class="timeline-date">23 May</div>
+                <div class="timeline-hijri">6 ذو الحجة</div>
+                <div class="timeline-location">مكة</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">4</div>
+                <div class="timeline-day">الأحد</div>
+                <div class="timeline-date">24 May</div>
+                <div class="timeline-hijri">7 ذو الحجة</div>
+                <div class="timeline-location">مكة</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">5</div>
+                <div class="timeline-day">الاثنين</div>
+                <div class="timeline-date">25 May</div>
+                <div class="timeline-hijri">8 ذو الحجة</div>
+                <div class="timeline-location">مكة</div>
+            </div>
+            <div class="timeline-item highlight">
+                <div class="timeline-number">6</div>
+                <div class="timeline-day">الثلاثاء</div>
+                <div class="timeline-date">26 May</div>
+                <div class="timeline-hijri">9 ذو الحجة</div>
+                <div class="timeline-location">يوم عرفة</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">7</div>
+                <div class="timeline-day">الأربعاء</div>
+                <div class="timeline-date">27 May</div>
+                <div class="timeline-hijri">10 ذو الحجة</div>
+                <div class="timeline-location">أول يوم عيد (الرجم - الذبح)</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">8</div>
+                <div class="timeline-day">الخميس</div>
+                <div class="timeline-date">28 May</div>
+                <div class="timeline-hijri">11 ذو الحجة</div>
+                <div class="timeline-location">ثاني يوم العيد (أعمال الحج)</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">9</div>
+                <div class="timeline-day">الجمعة</div>
+                <div class="timeline-date">29 May</div>
+                <div class="timeline-hijri">12 ذو الحجة</div>
+                <div class="timeline-location">ثالث يوم العيد - توجه إلى المدينة</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">10</div>
+                <div class="timeline-day">السبت</div>
+                <div class="timeline-date">30 May</div>
+                <div class="timeline-hijri">13 ذو الحجة</div>
+                <div class="timeline-location">المدينة</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">11</div>
+                <div class="timeline-day">الأحد</div>
+                <div class="timeline-date">31 May</div>
+                <div class="timeline-hijri">14 ذو الحجة</div>
+                <div class="timeline-location">المدينة - الكويت</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video -->
+
+    
+    <section class="section-small">
+        <h2>رحلة الحج</h2>
+        <p class="subtitle">شاهد تجربة الحجاج مع حملتنا</p>
+        
+
+        <div class="video-wrapper">
+            <iframe width="844" height="475" src="https://www.youtube.com/embed/-VxOZmib0B8" title="كَمَا وَلدَتْهُ أمُّه.. | حملة البلد الأمين - الحاج حميد صرخوه | 1446هـ - 2025م" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <!-- <iframe src="https://youtu.be/-VxOZmib0B8" allowfullscreen></iframe> -->
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>تواصل معنا</h2>
+        
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>مقر الحملة</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-label">📍 العنوان</div>
+                    <div class="contact-value">الرميثية - قطعة 8 - شارع أسامة بن زيد - منزل 37 - الكويت</div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-label">📞 الهاتف الأول</div>
+                    <a href="tel:96961196">96961196</a>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-label">📞 الهاتف الثاني</div>
+                    <a href="tel:96961197">96961197</a>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-label">📞 الهاتف الثالث</div>
+                    <a href="tel:96961198">96961198</a>
+                </div>
+
+                <div class="whatsapp-cta">
+                    <!-- <a href="https://wa.me/+96596961196">💬 تواصل عبر واتساب</a> -->
+                    <a href="https://wa.me/+96596961196" class="fa fa-whatsapp" target="_blank"> تواصل عبر واتساب</a>
+
+                </div>
+            </div>
+            <!-- <iframe src="" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d111315.59385862997!2d48.072266000000006!3d29.323046000000005!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fcf9dfcb5e77325%3A0x6461c7c2d1d61016!2s83CC%2BWW2%2C%20Rumaithiya%2C%20Kuwait!5e0!3m2!1sen!2sus!4v1770229252287!5m2!1sen!2sus" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social">
+            <a href="https://wa.me/+96596961196" class="fa fa-whatsapp" target="_blank"></a>
+            <!-- Instagram Icon -->
+            <a href="https://www.instagram.com/albaladalamin/" class="fa fa-instagram" target="_blank"></a>
+            <!-- YouTube Icon -->
+            <a href="https://www.youtube.com/@albaladalamin2396" class="fa fa-youtube" target="_blank"></a>
+        </div>
+        <p>© 2026 حملة البلد الأمين</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
